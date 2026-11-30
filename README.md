@@ -1,6 +1,6 @@
 # TEMPO Work skills
 
-The 17 Claude skills from TEMPO Work, the self-paced course by Erica Layer (Layer Advisory). They install together as one plugin, called `tempo-work`.
+The 18 Claude skills from TEMPO Work, the self-paced course by Erica Layer (Layer Advisory). They install together as one plugin, called `tempo-work`.
 
 Each skill teaches Claude to do one job the way I do it. A skill only switches on when a task matches it, so the ones you don't need stay out of the way.
 
@@ -22,7 +22,7 @@ You need a paid Claude plan (Pro, Max, Team or Enterprise).
 2. Click **Add**, then **Add marketplace**, paste `erica301/tempo-work-skills`, and confirm.
 3. Open **Tempo work** (from tempo-work-skills) and click **Add**. This second Add is the one that puts the skills in your Claude.
 4. **Updates:** when I announce a new version, open **Customize**, then **Plugins**, then **Manage marketplaces**. Click the **⋯** beside tempo-work-skills and choose **Check for updates**. (Sync automatically only works if you connect Claude to your own GitHub account, so most people use Check for updates.)
-5. Start a new chat and ask: "Which tempo-work skills can you see?" It should list all 17.
+5. Start a new chat and ask: "Which tempo-work skills can you see?" It should list all 18.
 
 Some skills run on their own when a task matches, like checking a sum with a script. To make sure they do, also paste the instruction lines from the course portal's skill library into Settings, Account, Instructions for Claude. You only do this once.
 
@@ -37,6 +37,8 @@ Some skills run on their own when a task matches, like checking a sum with a scr
 **Think it through:** widen-it, board-interview (makes your own my-board)
 
 **Build your own:** make-a-skill, make-an-automation, make-a-rubric, wrap-session
+
+**Your daily plan:** daily-plan-setup. Run it in a Cowork task, because it creates the scheduled tasks your daily plan runs on.
 
 TEMPO Work learners: the course portal explains why each one matters and which lesson uses it.
 
