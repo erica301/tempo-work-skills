@@ -13,7 +13,7 @@ Ask first: "You already have a my-voice skill. Do you want to improve it, or sta
 
 ## The interview
 
-1. **Read my sent emails, if I agree.** If my email is connected, ask whether you can read 10 to 15 of my recent sent emails to see how I actually write. Skip anything personal. If I say no, or it isn't connected, move on.
+1. **Read my sent emails, if I agree.** Check whether my email is connected by looking at the tools you have (Gmail, Outlook or another mail connector); don't assume it isn't. If it is, ask whether you can read 10 to 15 of my recent sent emails to see how I actually write. Skip anything personal. If I say no, or no mail tool is connected, move on.
 2. **Ask for samples.** Five or six things I've written that really sound like me: LinkedIn posts, a newsletter, a report, a long email. Paste them, or name where they are if you can read my files.
 3. **Ask these together, in one message,** and say "You can answer by number":
    1. Who do you mostly write for?
