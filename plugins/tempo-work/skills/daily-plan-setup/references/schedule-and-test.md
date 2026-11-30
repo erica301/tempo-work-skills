@@ -1,6 +1,6 @@
 ### 3a. Write down the connections
 
-From step 1, step 2 and the topics above, settle these values. You'll use them in the scheduled tasks.
+From step 1, step 2 and the Part 3 topics in SKILL.md, settle these values. You'll use them in the scheduled tasks.
 
 - `EMAIL_APP`: "Gmail", "Outlook", or the app's name, for the main account.
 - `EMAIL_SERVER`: the main account's server name.
